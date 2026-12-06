@@ -19,12 +19,15 @@
 </div>
 
 <header class="banner">
+    <div class="banner-animation" aria-hidden="true">
+        <canvas width="3000" height="1000"></canvas>
+    </div>
     <nav>
         <a href="index.html" class="active">HOME</a>
         <a href="about.html">ABOUT ME</a>
         <a href="projects.html">PROJECTS</a>
-        <a href="coursework.html">COURSEWORK</a>
         <a href="contact.html">CONTACT</a>
+        <a href="https://andpproximately.tumblr.com">ARTFOLIO</a>
     </nav>
 </header>
 
@@ -38,7 +41,7 @@
         <a href="index.html" class="active">HOME</a>
         <a href="about.html">ABOUT ME</a>
         <a href="projects.html">PROJECTS</a>
-        <a href="coursework.html">COURSEWORK</a>
+
         <a href="contact.html">CONTACT</a>
     </nav>
 </div>
@@ -90,7 +93,7 @@
             I'm from the Philippines, studying a Bachelor's Degree in Multimedia Arts w/ spec. in Digital Film and Animation.
         </p>
      <p class="intro-text reveal">
-            Across dimensions; <br> This website compiles my general information, writing projects, commission work, and coursework! 
+            Across dimensions; <br> This website compiles my general information, writing projects, commission work, and writings! 
         </p>
         </div>
 </main>
@@ -99,9 +102,12 @@
 <blockquote class="reveal">"HOPE BE UPON YOU!"</blockquote>
 
 <footer>
-    <p>Andree Joe Cornejo<br> ⋆˖⁺‧₊☽🔆☾₊‧⁺˖⋆ <br>2026</p>
+        <p>© Approximately! Studios | 2026</p>
 </footer>
 
+<script src="https://code.createjs.com/1.0.0/createjs.min.js"></script>
+<script src="assets/headerr.js"></script>
+<script src="assets/header-init.js"></script>
 <script>
     const intro = document.querySelector('#intro');
     const paint = document.querySelector('#paint-rise');
@@ -120,15 +126,7 @@
 
         intro.remove();
         document.body.classList.remove('intro-active');
-
-        let banner = document.querySelector('.banner');
-
-        if (banner) {
-            setTimeout(function() {
-                banner.style.backgroundImage =
-                    'url("assets/backgroundstill.gif")';
-            }, 260);
-        }
+        initHeaderAnimation();
 
     }, 3000);
 </script>

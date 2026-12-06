@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Darumadrop+One&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Londrina+Outline&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body class="about-page">
 <div id="mini-bar">
     <a href="index.html" class="eye">
         <img src="assets/eye.gif" alt="Home" >
@@ -19,7 +19,7 @@
         <a href="index.html">HOME</a>
         <a href="about.html" class="active">ABOUT ME</a>
         <a href="projects.html">PROJECTS</a>
-        <a href="coursework.html">COURSEWORK</a>
+
         <a href="contact.html">CONTACT</a>
     </nav>
 </div>
@@ -27,12 +27,15 @@
 <button id="dark-mode-btn">月</button>
 
     <header class="banner">
+        <div class="banner-animation" aria-hidden="true">
+            <canvas width="3000" height="1000"></canvas>
+        </div>
         <nav>
             <a href="index.html">HOME</a>
             <a href="about.html" class="active">ABOUT ME</a>
             <a href="projects.html">PROJECTS</a>
-            <a href="coursework.html">COURSEWORK</a>
             <a href="contact.html">CONTACT</a>
+        <a href="https://andpproximately.tumblr.com">ARTFOLIO</a>
         </nav>
     </header>
 <div class="container">
@@ -80,10 +83,12 @@ I am an INFJ, but despite that, I'd like to be an instrument of hope and laughte
                     <h3 class="script-label">Skills</h3>
                     <ul>
                         <li>Digital art</li>
+                        <li>Traditional art</li>
                         <li>Rotoscoped animation</li>
                         <li>Creative writing</li>
                         <li>Concept making</li>
                         <li>Video editing</li>
+                        <li>Making references</li>
                     </ul>
                 </div>
 
@@ -138,20 +143,12 @@ I am an INFJ, but despite that, I'd like to be an instrument of hope and laughte
     </main>
 </div>
 <footer>
-    <p>Andree Joe Cornejo<br> ⋆˖⁺‧₊☽🔆☾₊‧⁺˖⋆ <br>2026</p>
+    <p>© Approximately! Studios | 2026</p>
 </footer>
-<script>
-setTimeout(function() {
-
-    let banner = document.querySelector('.banner');
-
-    setTimeout(function() {
-        banner.style.backgroundImage =
-            'url("assets/backgroundstill.gif")';
-    });
-
-}, 1500);
-</script>
+<script src="https://code.createjs.com/1.0.0/createjs.min.js"></script>
+<script src="assets/headerr.js"></script>
+<script src="assets/header-init.js"></script>
+<script>initHeaderAnimation();</script>
 <script src="script.js"></script> 
 </body>
 </html>

@@ -17,7 +17,7 @@
         <a href="index.html">HOME</a>
         <a href="about.html">ABOUT ME</a>
         <a href="projects.html">PROJECTS</a>
-        <a href="coursework.html">COURSEWORK</a>
+
         <a href="contact.html" class="active">CONTACT</a>
     </nav>
     </div>
@@ -25,12 +25,15 @@
     <button id="dark-mode-btn">月</button>
 
        <header class="banner">
+        <div class="banner-animation" aria-hidden="true">
+            <canvas width="3000" height="1000"></canvas>
+        </div>
         <nav>
             <a href="index.html">HOME</a>
             <a href="about.html">ABOUT ME</a>
             <a href="projects.html">PROJECTS</a>
-            <a href="coursework.html">COURSEWORK</a>
             <a href="contact.html" class="active">CONTACT</a>
+         <a href="https://andpproximately.tumblr.com">ARTFOLIO</a>
         </nav>
     </header>
 
@@ -197,20 +200,48 @@
     </div>
 
     <footer>
-    <p>Andree Joe Cornejo<br> ⋆˖⁺‧₊☽🔆☾₊‧⁺˖⋆ <br>2026</p>
+        <p>© Approximately! Studios | 2026</p>
     </footer>
-<script>
-setTimeout(function() {
-
-    let banner = document.querySelector('.banner');
-
-    setTimeout(function() {
-        banner.style.backgroundImage =
-            'url("assets/backgroundstill.gif")';
-    });
-
-}, 1500);
-</script>
+<script src="https://code.createjs.com/1.0.0/createjs.min.js"></script>
+<script src="assets/headerr.js"></script>
+<script src="assets/header-init.js"></script>
+<script>initHeaderAnimation();</script>
 <script src="script.js"></script> 
+<script>
+const form = document.querySelector('#job-form');
+const message = document.querySelector('#form-message');
+
+form.addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    let name = document.querySelector('#full-name').value;
+    let email = document.querySelector('#email').value;
+    let company = document.querySelector('#company').value;
+    let other = document.querySelector('#contact-other').value;
+    let smn = document.querySelector('#smn').value;
+    let deadline = document.querySelector('#deadline').value;
+    let pay = document.querySelector('#pay').value;
+    let position = document.querySelector('#position').value;
+    let type = document.querySelector('input[name="type"]:checked').value;
+    let details = document.querySelector('#details').value;
+
+    let subject = 'Job Application: ' + position + ' from ' + name;
+    let body = 'Name: ' + name + '\n' +
+               'Email: ' + email + '\n' +
+               'Company/Channel: ' + company + '\n' +
+               'Discord/Phone: ' + other + '\n' +
+               'Social Media: ' + smn + '\n' +
+               'Needed by: ' + deadline + '\n' +
+               'Budget: $' + pay + '\n' +
+               'Type: ' + type + '\n\n' +
+               details;
+
+    window.location.href = 'mailto:andpproximatelybusiness@gmail.com' +
+        '?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+
+    message.textContent = 'Greatest of thanks, as I, Andree! Last Name Approximately have now received your information(I now possess the knowledge of where you reside.)';
+});
+</script>
 </body>
 </html>
